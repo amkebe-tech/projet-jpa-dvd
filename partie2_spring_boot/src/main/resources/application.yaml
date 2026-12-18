@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: dvdshop
+  datasource:
+    url: "jdbc:mysql://localhost:3306/dvdshop?createDatabaseIfNotExist=true"
+    username: root
+    password: kebe20171487
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
